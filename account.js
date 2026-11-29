@@ -1,5 +1,5 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (Flash diamond)
 // =======================================================
 var website_name = "Flash diamond";
 
